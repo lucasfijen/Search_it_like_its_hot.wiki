@@ -6,7 +6,7 @@ Welcome to the Search_it_like_its_hot wiki!
 -Levi Kok 11051833 <br>
 
 ##### Table of Contents  
-[Pagina 1](#nieuwe-pagina-1)  
+[Pagina 1](/nieuwe-pagina-1)  
 [Emphasis](#emphasis)  
 ...snip...    
 <a name="headers"/>
