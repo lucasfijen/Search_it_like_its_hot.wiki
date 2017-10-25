@@ -1,7 +1,7 @@
 Welcome to the Search_it_like_its_hot wiki!
 
 -Dante Niewenhuis 11058595<br>
--Jier <br>
+-Jier Nzuanzu 10223258<br>
 -Lucas <br>
 -Levi Kok 11051833 <br>
 
