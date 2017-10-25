@@ -1,5 +1,15 @@
 Welcome to the Search_it_like_its_hot wiki!
 
+-Dante Niewenhuis 11058595<br>
+-Jier <br>
+-Lucas <br>
+-Levi Kok 11051833 <br>
+
+## Presentation
+Check out our [supahot presentation](https://google.com)
+
+
+
 <h2>How you will be marked</h2>
 <ul>
     <li>Sent the URL of your guthub wiki to Maarten Marx BEFORE the presentation.</li>
