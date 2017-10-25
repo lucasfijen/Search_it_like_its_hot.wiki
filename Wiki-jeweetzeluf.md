@@ -5,6 +5,7 @@ Welcome to the Search_it_like_its_hot wiki!
 -Lucas <br>
 -Levi Kok 11051833 <br>
 
+[[my internal link|nieuwe-pagina-1]]
 ##### Table of Contents  
 [Pagina 1](/nieuwe-pagina-1)  
 [Emphasis](#emphasis)  
