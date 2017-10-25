@@ -5,11 +5,11 @@ Welcome to the Search_it_like_its_hot wiki!
 -Lucas <br>
 -Levi Kok 11051833 <br>
 
-[[my internal link|nieuwe-pagina-1]]
+
 ##### Table of Contents  
-[Pagina 1](/nieuwe-pagina-1)  
-[Emphasis](#emphasis)  
-...snip...    
+[[Pagina 1|nieuwe-pagina-1]]
+[[Pagina 2|nieuwe-pagina-2]]
+[[Pagina 3|nieuwe-pagina-3]]
 <a name="headers"/>
 
 
