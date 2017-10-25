@@ -7,9 +7,9 @@ Welcome to the Search_it_like_its_hot wiki!
 
 
 ##### Table of Contents  
-[[Pagina 1|nieuwe-pagina-1]]
-[[Pagina 2|nieuwe-pagina-2]]
-[[Pagina 3|nieuwe-pagina-3]]
+[[Pagina 1|nieuwe-pagina-1]]<br>
+[[Pagina 2|nieuwe-pagina-2]]<br>
+[[Pagina 3|nieuwe-pagina-3]]<br>
 <a name="headers"/>
 
 
