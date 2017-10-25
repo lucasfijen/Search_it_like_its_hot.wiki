@@ -5,6 +5,13 @@ Welcome to the Search_it_like_its_hot wiki!
 -Lucas <br>
 -Levi Kok 11051833 <br>
 
+##### Table of Contents  
+[Pagina 1](#headers)  
+[Emphasis](#emphasis)  
+...snip...    
+<a name="headers"/>
+
+
 ## Presentation
 Check out our [supahot presentation](https://google.com)
 
