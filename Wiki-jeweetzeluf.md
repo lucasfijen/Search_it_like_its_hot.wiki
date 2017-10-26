@@ -1,9 +1,9 @@
 Welcome to the Search_it_like_its_hot wiki!
 
--Dante Niewenhuis 11058595<br>
--Jier Nzuanzu 10223258<br>
--Lucas Fijen 10813268<br>
--Levi Kok 11051833 <br>
+Dante Niewenhuis 11058595<br>
+Jier Nzuanzu 10223258<br>
+Lucas Fijen 10813268<br>
+Levi Kok 11051833 <br>
 
 
 ##### Table of Contents  
