@@ -1,0 +1,1 @@
+Search as we know it from Google. Give a result page (SERP), with links to the documents and some description of each hit.
