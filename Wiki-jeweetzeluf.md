@@ -7,9 +7,12 @@ Welcome to the Search_it_like_its_hot wiki!
 
 
 ##### Table of Contents  
-[[Pagina 1|nieuwe-pagina-1]]<br>
-[[Pagina 2|nieuwe-pagina-2]]<br>
-[[Pagina 3|nieuwe-pagina-3]]<br>
+[[Search as we know it|search-as-we-know-it]]<br>
+[[Advanced search|advanced-search]]<br>
+[[Wordcloud|wordcloud]]<br>
+[[Hits over time|hits-over-time]]<br>
+[[Results evaluation|results-evaluation]]<br>
+[[Ranking|ranking]]<br>
 <a name="headers"/>
 
 
