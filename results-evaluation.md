@@ -24,7 +24,7 @@ Our 5 queries for which we tested our search engine of Stack Overflow:
 		</description>
 	</topic>
 
-Judge one results
+### Judge Results
 
 
 | Judge 1       | Judge 2       | P@10 | P@10 |
