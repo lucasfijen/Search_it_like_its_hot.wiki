@@ -12,7 +12,7 @@ We are able to exclude terms by adding to the query: 'EXCLUDE [term]'
 This means that the term may not occur in the document
 
 ### Filtering on about of returned documents
-We are able to filter on exclusion by adding to the query: 'SIZE [number of documents to return]'
+We are able to select how many documents we get returned by adding to the query: 'SIZE [number of documents to return]'
 
 
 
