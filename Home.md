@@ -5,6 +5,7 @@ Jier Nzuanzu 10223258<br>
 Lucas Fijen 10813268<br>
 Levi Kok 11051833 <br>
 
+[Link to our presentation](https://docs.google.com/presentation/d/1x6-NArcIE-m4oo7C5v6SaXOYnYvhoHjcNrRaFcCArYA/edit?usp=sharing)
 
 ##### Table of Contents  
 [[Search as we know it|search-as-we-know-it]]<br>
