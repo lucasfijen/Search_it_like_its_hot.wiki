@@ -9,4 +9,5 @@ from the a document the following objects are taken and indexed separately:
 - all comments
 - score
 - viewcount
- 
+
+The parsing of the files and pushing it to the server to about 1.5 hours on a pc with a CPU with 4 cores and 16GB ram.
