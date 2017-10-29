@@ -12,7 +12,7 @@ Levi Kok 11051833 <br>
 [[Advanced search|advanced-search]]<br>
 [[Wordcloud|wordcloud]]<br>
 [[Hits over time|hits-over-time]]<br>
-[[Ranking & Evaluation|ranking-&-evaluation]]<br>
+[[Ranking & Evaluation|ranking-and-evaluation]]<br>
 
 <a name="headers"/>
 
