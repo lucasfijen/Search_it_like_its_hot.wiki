@@ -1,6 +1,6 @@
 Welcome to the Search it like its hot wiki!<br>
 This repository contains a search engine based on the dataset of Stack Exchange using Elasticsearch, written in Python3.6.
-This project is created as an assignment for the subject Searchengines at the University of Amsterdam.
+This project was created as an assignment for the subject Searchengines at the University of Amsterdam.
 
 Dante Niewenhuis 11058595<br>
 Jier Nzuanzu 10223258<br>
