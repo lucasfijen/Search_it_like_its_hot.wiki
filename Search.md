@@ -27,7 +27,7 @@ If no timeframe is given, the results of the given year are returned.
 
 ### Filtering on category
 It's also possible to choose one, multiple or exclude categories. This can be done by the query: 
-'CATEGORY ((optional not) (categoryname))^+'<br>
+'CATEGORY [(optional not) (categoryname)]^+'<br>
 Multiple categories can be put behind eachother, and optionally split with an 'and' or 'or'. A whitespace is normally considered as an seperator for different categories. If a not is written, only the categorie directly behind it is negated, and will be excluded from the results. If all given categories are negated, all categories will be searched except the ones negated. 
 
 <b>Example query:</b> CATEGORY christianity not 3dprinting cooking and math. (This will result into the categories christianity, cooking and math beeing searched. 
