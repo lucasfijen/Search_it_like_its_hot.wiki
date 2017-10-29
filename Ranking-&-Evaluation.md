@@ -37,6 +37,6 @@ Our 5 queries for which we tested our search engine of Stack Overflow:
 
 Average precision at 10 = 0.50
 
+We calculated Cohen's Kappa, which gives a measure for how much the judges agreed with each other (0 = minimum, 1 = maximum):
 Cohen's Kappa = 0.84
-
 
