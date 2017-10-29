@@ -1,5 +1,10 @@
-get p7zip:<br>
-$ sudo apt-get install p7zip-full
+Required packages:
+- Python 3.6
+- Elasticsearch 5.6.3 (and it's python package)
+- WordCloud for Python3
+- Flask (http://flask.pocoo.org/)
+- p7zip (sudo apt-get install p7zip-full)
+
 
 Step 1: make a few folders
 
