@@ -53,6 +53,8 @@ Cohen's Kappa = 0.84
 
 #### Version 2
 
+In Version 2 the query handler has been changed so it will search in more fields of the documents. To these fields weights has been added as well.
+
 | Judge 1       | Judge 2       | P@10 | P@10 |
 | ------------- | ------------- | ---- | ---- |
 | RRRRRNNNNR  | RRRRNNNNNN  | 0.6 | 0.3 |
@@ -67,3 +69,5 @@ Average precision at 10 = 0.66
 
 We calculated Cohen's Kappa, which gives a measure for how much the judges agreed with each other (0 = minimum, 1 = maximum):<br>
 Cohen's Kappa = 0.62
+
+The second version of the search engine shows much better results. This is most likely because the engine looks at a bigger portion of the document.
