@@ -26,6 +26,9 @@ Our 5 queries for which we tested our search engine of Stack Exchange:
 		</description>
 	</topic>
 
+For stack exchange, the queries provided can be expected to be in the form of a question. Therefor all queries are questions. They range from a specific question (how long) to more broader questions (how does ... work?).
+
+
 ## Judge Results
 
 #### Version 1
