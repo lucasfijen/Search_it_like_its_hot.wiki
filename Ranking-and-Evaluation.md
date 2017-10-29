@@ -52,13 +52,15 @@ Cohen's Kappa = 0.84
 
 #### Version 2
 
+| ------------- | ------------- | ---- | ---- |
 | Judge 1       | Judge 2       | P@10 | P@10 |
 | ------------- | ------------- | ---- | ---- |
-| RRRRRNNNNR  | RRRRNNNNNN  | 0.6 | 0.4 |
-| NNRRRNRRNN  | NNRRNNNNN | 0.5 | 0.2 |
-| RRRNRRNNRN  | RRRRNRRRNR  | 0.6 | 0.8 |
-| RRRRNNRNRR  | RRRRRRRNRR  | 0.7 | 0.9 |
-| RNRNNNNRNN  | RNRNNRNRR  | 0.3 | 0.5 |
+| RRRRRNNNNR  | RRRRNNNNNN  | 0.6 | 0.3 |
+| NNRRRNRRNN  | RRRNRRNNNN | 0.5 | 0.5 |
+| RRRNRRNNRN  | RRRRNRRRNN  | 0.6 | 0.7 |
+| RRRRNNRNRR  | RRRRRRNRRN  | 0.7 | 0.8 |
+| RNRNNNNRNN  | RRRNNNRRRR  | 0.3 | 0.7 |
+
 
 Average precision at 10 = 0.50
 
