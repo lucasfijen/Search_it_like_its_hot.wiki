@@ -26,9 +26,9 @@ Our 5 queries for which we tested our search engine of Stack Exchange:
 		</description>
 	</topic>
 
-## Judge Results
+### Judge Results
 
-### Version 1
+#### Version 1
 
 | Judge 1       | Judge 2       | P@10 | P@10 |
 | ------------- | ------------- | ---- | ---- |
@@ -43,7 +43,7 @@ Average precision at 10 = 0.50
 We calculated Cohen's Kappa, which gives a measure for how much the judges agreed with each other (0 = minimum, 1 = maximum):<br>
 Cohen's Kappa = 0.84
 
-### Version 2
+#### Version 2
 
 | Judge 1       | Judge 2       | P@10 | P@10 |
 | ------------- | ------------- | ---- | ---- |
