@@ -22,7 +22,7 @@ The optional timeframe functions are:
 - from/since: inclusive from given date
 - after: exclusive from given date
 
-If no timeframe is given, the results of the given year are returned.
+If no timeframe is given, the results of the given year are returned.<br>
 <b> Example query:</b> DATE after 2010 (this will return all the results for the year 2011 and later)
 
 ### Filtering on category
