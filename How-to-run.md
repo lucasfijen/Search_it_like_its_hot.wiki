@@ -1,0 +1,22 @@
+Step 1: make a few folders
+
+In the the folder of the search engine make three folders:
+- dataset
+- json_files
+- json_bulks
+
+Step 2: get a dataset
+
+go to https://archive.org/details/stackexchange
+
+download a few small categories from the 7z map (make sure u get the normal ones and not the meta files)
+place the .7z files in the dataset folder.
+
+Step 3: parse the dataset to json bulks
+
+- run parse_to_json.py
+- then run bulk.py
+
+Step 4: push to the server
+
+- run push_to_server.py
