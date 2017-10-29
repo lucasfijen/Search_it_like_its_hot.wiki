@@ -70,4 +70,4 @@ Average precision at 10 = 0.66
 We calculated Cohen's Kappa, which gives a measure for how much the judges agreed with each other (0 = minimum, 1 = maximum):<br>
 Cohen's Kappa = 0.62
 
-The second version of the search engine shows much better results. This is most likely because the engine looks at a bigger portion of the document.
+The second version of the search engine shows much better results. This is most likely because the engine looks at a bigger portion of the document.Furhermore, there has been a change of judges as the rate of Cohen's Kappa shows; one old judge vs a new one.
