@@ -17,8 +17,5 @@ Levi Kok 11051833 <br>
 
 <a name="headers"/>
 
-
 ## Presentation
 Check out our [presentation](https://docs.google.com/presentation/d/1x6-NArcIE-m4oo7C5v6SaXOYnYvhoHjcNrRaFcCArYA/edit?usp=sharing)
-
-
