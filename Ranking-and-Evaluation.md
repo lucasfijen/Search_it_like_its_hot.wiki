@@ -42,6 +42,7 @@ There are two versions for the judgements. Due to practical challenges, in versi
 | RRRNRRNNRN  | RRRRNRRRNR  | 0.6 | 0.8 |
 | RRRRNNRNRR  | RRRRRRRNRR  | 0.7 | 0.9 |
 | RNRNNNNRNN  | RNRNNRNRRN  | 0.3 | 0.5 |
+|average||0.44|0.56
 
 Average precision at 10 = 0.50
 
@@ -59,6 +60,7 @@ Cohen's Kappa = 0.84
 | RRRRRRRNRR  | RRRRNRRRNN  | 0.9 | 0.7 |
 | RRRRRRRRRR  | RRRRRRNRRN  | 1.0 | 0.8 |
 | RRRRNRNNNR  | RRRNNNRRRR  | 0.6 | 0.7 |
+|average||0.72|0.6|
 
 
 Average precision at 10 = 0.50
