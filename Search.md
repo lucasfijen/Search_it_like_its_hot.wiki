@@ -47,4 +47,4 @@ These are two examples of combined advanced search queries:<br>
 > This will return the results for the query 'bake an egg' in all categories except cooking for the year 2015 and earlier.
 
 ### Faceted Search
-So these advanced functions can be used as faceted search. Ones a search has been performed but the results need to be more specific, one can simply add one of the above mentioned functions to the query. These will make the results more specific. We choose to conclude this faceted in the search bar as we prefered a more minimalistic page for our search engine. "The simples things are often the truest" (Richard Bach, 1936).
+So these advanced functions can be used as faceted search. Ones a search has been performed but the results need to be more specific, one can simply add one of the above mentioned functions to the query. These will make the results more specific. We choose to conclude this faceted in the search bar as we prefered a more minimalistic page for our search engine. <i>"The simples things are often the truest"</i> (Richard Bach, 1936).
