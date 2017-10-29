@@ -8,4 +8,5 @@ from the a document the following objects are taken and indexed separately:
 - the other answers
 - all comments
 - score
+- viewcount
  
