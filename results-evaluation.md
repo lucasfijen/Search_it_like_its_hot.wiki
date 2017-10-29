@@ -37,6 +37,6 @@ Our 5 queries for which we tested our search engine of Stack Overflow:
 
 Average precision at 10 = 0.50
 
-Cohen's Kappa = -2.47
+Cohen's Kappa = 0.84
 
 
