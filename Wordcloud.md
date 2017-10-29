@@ -3,3 +3,9 @@ Our choice has been to download the package wordcloud using pip, thus option two
 Example of a wordcloud of the collection of documents with topic 3D-Printing
 
 [[https://github.com/lucasfijen/Search_it_like_its_hot/blob/master/presentatie/wordcloud.jpg|alt=wordcloud]]
+
+Another wordcloud with the topic Christianity
+
+[[https://github.com/lucasfijen/Search_it_like_its_hot/blob/master/presentatie/wordcloud2.png|alt=wordcloud]]
+
+From the look of it, the wordcloud looks like it accurately describes the topic.
