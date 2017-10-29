@@ -58,10 +58,9 @@ Average precision at 10 = 0.50
 We calculated Cohen's Kappa, which gives a measure for how much the judges agreed with each other (0 = minimum, 1 = maximum):<br>
 Cohen's Kappa = 0.84
 
+### The answers to the query
 
-antwoorden 2:
-
-query 1:
+#### Query 1: Is masturbation a sin?
 
 - http://buddhism.stackexchange.com/questions/16127/Is-it-sinful-to-masturbate-in-Bhutanese-variety-of-Vajrayana?
 - http://christianity.stackexchange.com/questions/48/What-is-the-biblical-basis-to-claim-that-masturbation-is-a-sin?
@@ -74,7 +73,7 @@ query 1:
 - http://health.stackexchange.com/questions/11856/Is-it-safe-to-cease-masturbation-for-good?
 - http://judaism.stackexchange.com/questions/80327/Is-it-prohibited-for-Noahides-to-masturbate?
 
-query 2:
+#### Query 2: How long to boil an egg?
 
 - http://cooking.stackexchange.com/questions/36908/How-long-can-boiled-eggs-be-stored-in-the-fridge?
 - http://cooking.stackexchange.com/questions/37298/How-long-to-steam-eggs-for?-(Instead-of-hard-boiling)
@@ -87,7 +86,7 @@ query 2:
 - http://physics.stackexchange.com/questions/242688/Entropy-change-in-a-boiling-egg
 - http://judaism.stackexchange.com/questions/71433/Hard-Boiled-Eggs
 
-query 3:
+#### Query 3: How to grill the perfect steak?
 
 - http://cooking.stackexchange.com/questions/82601/Grilling-beef-steak-on-a-contact-grill
 - http://cooking.stackexchange.com/questions/16257/Cooking-steak-on-the-grill
@@ -100,7 +99,7 @@ query 3:
 - http://cooking.stackexchange.com/questions/42451/How-to-determine-perfect-pan-temperature-for-steak?
 - http://cooking.stackexchange.com/questions/3218/How-do-you-cook-a-steak-like-those-found-in-fine-steakhouses?
 
-query 4:
+#### Query 4: How to lose fat and weight?
 
 - http://fitness.stackexchange.com/questions/24053/Losing-stomach-fat-without-losing-weight
 - http://fitness.stackexchange.com/questions/29479/how-to-lose-fat-hips-after-weight-loss?
@@ -113,7 +112,7 @@ query 4:
 - http://fitness.stackexchange.com/questions/13255/How-to-lose-fat-fast-and-healthily?
 - http://fitness.stackexchange.com/questions/10324/How-to-get-rid-of-belly-fat-(six-pack)-without-losing-weight?
 
-query 5:
+#### Query 5: How does a neural network work?
 
 - http://cs.stackexchange.com/questions/56805/How-does-a-recurrent-connection-in-a-neural-network-work?
 - http://mathematica.stackexchange.com/questions/141027/How-does-progress-monitor-of-Neural-Network-in-Mathematica-11.1.0-work
