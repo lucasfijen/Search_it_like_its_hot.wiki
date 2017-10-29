@@ -1,4 +1,6 @@
+## Basic Search
 
+## Advanced Search
 
 ### Filtering on date
 We are able to filter on date by adding to the query: 'DATE [from/since/after/before/until/in] [year]'
