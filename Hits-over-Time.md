@@ -4,7 +4,8 @@ When a search if made a timeline will appear beneath the searchbar. In this time
 
 This timeline is made by using the aggregation function in Elasticsearch. This function makes it so the query doesn't only return the results but also returns some stats. 
 The aggregation function is activated by adding:
-"aggs" : {
+
+"aggs" : {<br>
 	        "hits_over_time" : {
 	            "date_histogram" : {
 	                "field" : "creation_date",
