@@ -6,16 +6,16 @@ This timeline is made by using the aggregation function in Elasticsearch. This f
 The aggregation function is activated by adding:
 
 "aggs" : {<br>
-	        "hits_over_time" : {
-	            "date_histogram" : {
-	                "field" : "creation_date",
-	                "interval" : "month"
-	            }
-	        },
-	        "found_categories":{
-	        		"terms": {"field": "categorie", "size": 1000}
-	        }
-	    }
+	        "hits_over_time" : {<br>
+	            "date_histogram" : {<br>
+	                "field" : "creation_date",<br>
+	                "interval" : "month"<br>
+	            }<br>
+	        },<br>
+	        "found_categories":{<br>
+	        		"terms": {"field": "categorie", "size": 1000}<br>
+	        }<br>
+	    }<br>
 
 to the query.
 
