@@ -2,7 +2,6 @@ Welcome to the Search_it_like_its_hot wiki!
 This repository contains a search engine based on the dataset of Stack Exchange using Elasticsearch.
 This project is created as an assignment for the subject Searchengines at the University of Amsterdam.
 
-By:<br>
 Dante Niewenhuis 11058595<br>
 Jier Nzuanzu 10223258<br>
 Lucas Fijen 10813268<br>
