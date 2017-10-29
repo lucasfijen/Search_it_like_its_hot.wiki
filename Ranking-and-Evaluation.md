@@ -31,6 +31,8 @@ For stack exchange, the queries provided can be expected to be in the form of a 
 
 ## Judge Results
 
+There are two versions for the judgements. Due to practical challenges, in version 1 the queries were first implemented on a limited dataset which made use of only a few categories (the queries were in these categories). After the search engine was done, version 2 repeats the queries and judgements for the full database with all categories.
+
 #### Version 1
 
 | Judge 1       | Judge 2       | P@10 | P@10 |
