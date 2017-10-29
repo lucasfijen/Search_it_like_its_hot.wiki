@@ -1,4 +1,4 @@
-Our 5 queries for which we tested our search engine of Stack Overflow:
+Our 5 queries for which we tested our search engine of Stack Exchange:
 
 	<topic number="1">
 		<query>Is masturbation a sin?</query>
