@@ -7,6 +7,7 @@ With this function we can search for words in multiple fields and assign a weigh
 
 ## Advanced Search
 
+[Advanced Search](https://youtu.be/4vnu6fvG9N4)
 U can also give a more advanced query by adding keywords.
 
 ### Filtering on date
