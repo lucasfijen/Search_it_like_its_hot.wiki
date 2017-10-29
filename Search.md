@@ -30,7 +30,7 @@ It's also possible to choose one, multiple or exclude categories. This can be do
 'CATEGORY [(optional not) (categoryname)]^+'<br>
 Multiple categories can be put behind eachother, and optionally split with an 'and' or 'or'. A whitespace is normally considered as an seperator for different categories. If a not is written, only the categorie directly behind it is negated, and will be excluded from the results. If all given categories are negated, all categories will be searched except the ones negated. 
 
-<b>Example query:</b> CATEGORY christianity not 3dprinting cooking and math. (This will result into the categories christianity, cooking and math beeing searched. 
+<b>Example query:</b> CATEGORY christianity not 3dprinting cooking and math (will result into the categories christianity, cooking and math beeing searched. 
 
 ### Increase results size
 Standard the search engine only returns the 10 best results. However this size can be increased by the query: 'SIZE [number]'.<br> <b>Example query:</b> SIZE 100 (will return the 100 best results).
