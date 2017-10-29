@@ -10,11 +10,11 @@ Levi Kok 11051833 <br>
 ##### Table of Contents  
 [[Assignment|Assignment]]<br>
 [[Dataset|Dataset]]<br>
+[[Hits over time|hits-over-time]]<br>
 [[How to run|How-to-run]]<br>
+[[Ranking & Evaluation|ranking-and-evaluation]]<br>
 [[Search|Search]]<br>
 [[Wordcloud|wordcloud]]<br>
-[[Hits over time|hits-over-time]]<br>
-[[Ranking & Evaluation|ranking-and-evaluation]]<br>
 
 <a name="headers"/>
 
