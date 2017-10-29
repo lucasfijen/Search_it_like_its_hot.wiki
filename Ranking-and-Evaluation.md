@@ -33,7 +33,7 @@ Our 5 queries for which we tested our search engine of Stack Exchange:
 | Judge 1       | Judge 2       | P@10 | P@10 |
 | ------------- | ------------- | ---- | ---- |
 | RRRRNNNNNN  | RRRRNNNNNN  | 0.4 | 0.4 |
-| NNRRRNRRNN  | NNRRNNNNN | 0.5 | 0.2 |
+| NNRRNNNNNN  | NNRRNNNNN | 0.2 | 0.2 |
 | RRRNRRNNRN  | RRRRNRRRNR  | 0.6 | 0.8 |
 | RRRRNNRNRR  | RRRRRRRNRR  | 0.7 | 0.9 |
 | RNRNNNNRNN  | RNRNNRNRR  | 0.3 | 0.5 |
@@ -48,7 +48,7 @@ Cohen's Kappa = 0.84
 | Judge 1       | Judge 2       | P@10 | P@10 |
 | ------------- | ------------- | ---- | ---- |
 | RRRRRNNNNR  | RRRRNNNNNN  | 0.6 | 0.4 |
-| NNRRNNNNNN  | NNRRNNNNN | 0.2 | 0.2 |
+| NNRRRNRRNN  | NNRRNNNNN | 0.5 | 0.2 |
 | RRRNRRNNRN  | RRRRNRRRNR  | 0.6 | 0.8 |
 | RRRRNNRNRR  | RRRRRRRNRR  | 0.7 | 0.9 |
 | RNRNNNNRNN  | RNRNNRNRR  | 0.3 | 0.5 |
