@@ -1,6 +1,6 @@
 Our 5 queries for which we tested our search engine of Stack Overflow:
 
-	<topic number="1"  >
+	<topic number="1">
 		<query>Is masturbation a sin?</query>
 		<description>An yes/no answer to the question
 		</description>
@@ -10,15 +10,15 @@ Our 5 queries for which we tested our search engine of Stack Overflow:
 		<description>Should give an time of how long to boil an egg
 		</description>
 	</topic>
-	<topic number="3"  >
+	<topic number="3">
 		<query>How to grill the perfect steak?</query>
 		<description>Gives a discription of how to grill a good steak		</description>
 	</topic>
-	<topic number="4"  >
+	<topic number="4">
 		<query>How to lose fat and weight?</query>
 		<description>A plan of how to lose fat and/or weight
 	</topic>
-	<topic number="5"  >
+	<topic number="5">
 		<query>How does a neural network work?</query>
 		<description>Information about the neural network
 		</description>
