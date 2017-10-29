@@ -56,9 +56,9 @@ Cohen's Kappa = 0.84
 | ------------- | ------------- | ---- | ---- |
 | RRRRRNNNNR  | RRRRNNNNNN  | 0.6 | 0.3 |
 | NNRRRNRRNN  | RRRNRRNNNN | 0.5 | 0.5 |
-| RRRNRRNNRN  | RRRRNRRRNN  | 0.6 | 0.7 |
-| RRRRNNRNRR  | RRRRRRNRRN  | 0.7 | 0.8 |
-| RNRNNNNRNN  | RRRNNNRRRR  | 0.3 | 0.7 |
+| RRRRRRRNRR  | RRRRNRRRNN  | 0.9 | 0.7 |
+| RRRRRRRRRR  | RRRRRRNRRN  | 1.0 | 0.8 |
+| RRRRNRNNNR  | RRRNNNRRRR  | 0.6 | 0.7 |
 
 
 Average precision at 10 = 0.50
