@@ -9,8 +9,7 @@ Levi Kok 11051833 <br>
 
 ##### Table of Contents  
 [[Assignment|Assignment]]<br>
-[[Search as we know it|search-as-we-know-it]]<br>
-[[Advanced search|advanced-search]]<br>
+[[Search|Search]]<br>
 [[Wordcloud|wordcloud]]<br>
 [[Hits over time|hits-over-time]]<br>
 [[Ranking & Evaluation|ranking-and-evaluation]]<br>
