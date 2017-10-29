@@ -39,9 +39,9 @@ Standard the search engine only returns the 10 best results. However this size c
 In this search engine wordclouds for each results can be created. For more information about our implementation of the wordclouds: [[Wordcloud|wordcloud]]. These can be shown by the command: SHOWCLOUD
 
 ### Example advanced search query
-These are two examples of combined advanced search queries:
-1.  father of jesus CATEGORY not movies christianity DATE 2010 SIZE 100<br>
+These are two examples of combined advanced search queries:<br>
+father of jesus CATEGORY not movies christianity DATE 2010 SIZE 100<br>
 > This will return the results for query 'father of jesus' in the category christianity for the year 2010 and returns the 100 best results.
 
-2.  bake an egg CATEGORY not cooking DATE before 2015<br>
+bake an egg CATEGORY not cooking DATE before 2015<br>
 > This will return the results for the query 'bake an egg' in all categories except cooking for the year 2015 and earlier.
