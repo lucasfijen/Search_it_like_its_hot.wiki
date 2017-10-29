@@ -3,11 +3,11 @@
 The basic function of searching for a query through text is done with the multi_match function in elasticsearch.
 With this function we can search for words in multiple fields and assign a weight to the fields. We have decided to make the title of the question a bit more important and the comments less imported.
 
-[Video demonstration of basic search](https://www.youtube.com/watch?v=YyAB-JA_TPg)
+[Video demonstration of our basic search](https://www.youtube.com/watch?v=YyAB-JA_TPg)
 
 ## Advanced Search
 
-[Video demonstration of the advanced search functions](https://youtu.be/4vnu6fvG9N4)
+[Video demonstration of our advanced search functions](https://youtu.be/4vnu6fvG9N4)
 U can also give a more advanced query by adding keywords.
 
 ### Filtering on date
