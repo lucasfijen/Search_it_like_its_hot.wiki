@@ -26,6 +26,8 @@ If no timeframe is given, the results of the given year are returned.
 <b> Example query:</b> DATE after 2010 (this will return all the results for the year 2011 and later)
 
 ### Filtering on category
+It's also possible to choose one, multiple or exclude categories. This can be done by the query: 
+'CATEGORY ((optional not) (categoriename))^+
 We are able to filter on category by adding to the query: 'CATEGORY (NOT) [category name]'
 
 ### Filtering on about of returned documents
