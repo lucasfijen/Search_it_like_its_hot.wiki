@@ -66,7 +66,5 @@
     <br/>
     It is far more interesting to have difficult queries (both for the search engine and for the judges) than to have queries on which all ten retrieved documents are relevant.
     So, try to create a good list of information needs.
-
-</li>
-<li>Change the ranking of your system, compute the average precision at 10 using your 5 queries, compare the results to your old system, and EXPLAIN what is going on.</li>
+Change the ranking of your system, compute the average precision at 10 using your 5 queries, compare the results to your old system, and EXPLAIN what is going on.</li>
 </ol>
