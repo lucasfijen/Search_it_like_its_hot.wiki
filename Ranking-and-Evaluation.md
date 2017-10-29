@@ -63,7 +63,7 @@ Cohen's Kappa = 0.84
 |average||0.72|0.6|
 
 
-Average precision at 10 = 0.50
+Average precision at 10 = 0.66
 
 We calculated Cohen's Kappa, which gives a measure for how much the judges agreed with each other (0 = minimum, 1 = maximum):<br>
 Cohen's Kappa = 0.84
