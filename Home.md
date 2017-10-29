@@ -1,4 +1,4 @@
-# Search it like its hot wiki!<br>
+Welcome to the Search it like its hot wiki!<br>
 This repository contains a search engine based on the dataset of Stack Exchange using Elasticsearch.
 This project is created as an assignment for the subject Searchengines at the University of Amsterdam.
 
