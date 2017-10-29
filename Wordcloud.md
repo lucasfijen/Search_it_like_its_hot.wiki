@@ -9,3 +9,5 @@ Another wordcloud with the topic Christianity:
 [[https://github.com/lucasfijen/Search_it_like_its_hot/blob/master/presentatie/wordcloud2.png|alt=wordcloud]]
 
 From the look of it, the wordcloud looks like it accurately describes the topic.
+
+This method of making a wordcloud work very well but the only problem is that it takes time to do it because it creates a file for each document and loads it. Another option for making a wordcloud would be to do it through javascript but this was something we found out after we already wrote the python file.
