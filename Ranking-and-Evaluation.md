@@ -26,7 +26,7 @@ Our 5 queries for which we tested our search engine of Stack Exchange:
 		</description>
 	</topic>
 
-### Judge Results
+## Judge Results
 
 #### Version 1
 
@@ -58,7 +58,7 @@ Average precision at 10 = 0.50
 We calculated Cohen's Kappa, which gives a measure for how much the judges agreed with each other (0 = minimum, 1 = maximum):<br>
 Cohen's Kappa = 0.84
 
-### The answers to the query
+## The answers to the query
 
 1. http://buddhism.stackexchange.com/questions/16127/Is-it-sinful-to-masturbate-in-Bhutanese-variety-of-Vajrayana?
 2. http://christianity.stackexchange.com/questions/48/What-is-the-biblical-basis-to-claim-that-masturbation-is-a-sin?
