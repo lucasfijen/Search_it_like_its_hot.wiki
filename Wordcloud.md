@@ -7,3 +7,4 @@ Our choice has been to download the package wordcloud using pip, thus option two
 Example of a wordcloud of the collection of documents with topic 3D-Printing
 
 [[https://github.com/lucasfijen/Search_it_like_its_hot/blob/master/presentatie/wordcloud.jpg|alt=wordcloud]]
+[[https://github.com/lucasfijen/Search_it_like_its_hot/blob/master/presentatie/wordcloud.jpg]]
