@@ -40,6 +40,8 @@ Our 5 queries for which we tested our search engine of Stack Exchange:
 
 Average precision at 10 = 0.50
 
+From these results, we can see that the first couple of results are often relevant, which is a good sign for a Google-like search engine. There are at least 2 relevant results for each query.
+
 We calculated Cohen's Kappa, which gives a measure for how much the judges agreed with each other (0 = minimum, 1 = maximum):<br>
 Cohen's Kappa = 0.84
 
