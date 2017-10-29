@@ -40,8 +40,8 @@ In this search engine wordclouds for each results can be created. For more infor
 
 ### Example advanced search query
 These are two examples of combined advanced search queries:<br>
-father of jesus CATEGORY not movies christianity DATE 2010 SIZE 100<br>
+- father of jesus CATEGORY not movies christianity DATE 2010 SIZE 100<br>
 > This will return the results for query 'father of jesus' in the category christianity for the year 2010 and returns the 100 best results.
 
-bake an egg CATEGORY not cooking DATE before 2015<br>
+- bake an egg CATEGORY not cooking DATE before 2015<br>
 > This will return the results for the query 'bake an egg' in all categories except cooking for the year 2015 and earlier.
