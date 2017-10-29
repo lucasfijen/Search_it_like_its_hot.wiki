@@ -12,11 +12,13 @@ Our 5 queries for which we tested our search engine of Stack Exchange:
 	</topic>
 	<topic number="3">
 		<query>How to grill the perfect steak?</query>
-		<description>Gives a discription of how to grill a good steak		</description>
+		<description>Gives a discription of how to grill a good steak		
+                </description>
 	</topic>
 	<topic number="4">
 		<query>How to lose fat and weight?</query>
 		<description>A plan of how to lose fat and/or weight
+                </description>
 	</topic>
 	<topic number="5">
 		<query>How does a neural network work?</query>
