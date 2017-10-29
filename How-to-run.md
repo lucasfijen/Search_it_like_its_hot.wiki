@@ -1,4 +1,4 @@
-get p7zip:
+get p7zip:<br>
 $ sudo apt-get install p7zip-full
 
 Step 1: make a few folders
