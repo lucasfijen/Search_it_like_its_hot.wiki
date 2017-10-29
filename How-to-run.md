@@ -8,10 +8,10 @@
 ### Steps to run
 Step 1: make a few folders
 
-> In the the folder of the search engine make three folders:
-> - dataset
-> - json_files
-> - json_bulks
+In the the folder of the search engine make three folders:
+- dataset
+- json_files
+- json_bulks
 
 Step 2: get a dataset
 
