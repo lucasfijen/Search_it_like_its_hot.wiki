@@ -1,3 +1,6 @@
+get p7zip:
+$ sudo apt-get install p7zip-full
+
 Step 1: make a few folders
 
 In the the folder of the search engine make three folders:
