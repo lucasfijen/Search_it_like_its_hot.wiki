@@ -8,14 +8,14 @@ With this function we can search for words in multiple fields and assign a weigh
 ## Advanced Search
 
 [Video demonstration of our advanced search functions](https://youtu.be/4vnu6fvG9N4)
-U can also give a more advanced query by adding keywords.
+The search engine accepts advanced query by adding keywords to the existing query.
 
 ### Filtering on date
-We are able to filter on date by adding to the query: 'DATE [from/since/after/before/until/in] [year]'
+One is able to filter on date by adding to the query: 'DATE [from/since/after/before/until/in] [year]'
 Filter on date (before, after, during), exclude, category, size, 
 
 ### Filtering on category
-We are able to filter on category by adding to the query: 'CATEGORY (NOT) [category name]'
+One is able to filter on category by adding to the query: 'CATEGORY (NOT) [category name]'
 
 ### Filtering on about of returned documents
-We are able to select how many documents we get returned by adding to the query: 'SIZE [number of documents to return]'
+One is able to select how many documents we get returned by adding to the query: 'SIZE [number of documents to return]'
