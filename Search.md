@@ -20,7 +20,8 @@ The optional timeframe functions are:
 - until: inclusive before
 - in: only returns for the given year
 - from/since: inclusive from given date
-- after: exclusive from given date<br>
+- after: exclusive from given date
+
 If no timeframe is given, the results of the given year are returned.
 <b> Example query:</b> DATE after 2010 (this will return all the results for the year 2011 and later)
 
