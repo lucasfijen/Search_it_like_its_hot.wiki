@@ -1,11 +1,11 @@
-Required packages:
+### Required packages
 - Python 3.6
 - Elasticsearch 5.6.3 (and it's python package)
 - WordCloud for Python3
 - Flask (http://flask.pocoo.org/)
 - p7zip (sudo apt-get install p7zip-full)
 
-
+### Steps to run
 Step 1: make a few folders
 
 In the the folder of the search engine make three folders:
