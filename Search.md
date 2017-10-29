@@ -33,8 +33,7 @@ Multiple categories can be put behind eachother, and optionally split with an 'a
 <b>Example query:</b> CATEGORY christianity not 3dprinting cooking and math. (This will result into the categories christianity, cooking and math beeing searched. 
 
 ### Increase results size
-Standard the search engine only returns the 10 best results. However this size can be increased by the query: 'SIZE [number]'. <b>Example query:</b> SIZE 100 (will return the 100 best results).
+Standard the search engine only returns the 10 best results. However this size can be increased by the query: 'SIZE [number]'.<br> <b>Example query:</b> SIZE 100 (will return the 100 best results).
 
 ### Show Wordclouds
 
-We are able to select how many documents we get returned by adding to the query: 'SIZE [number of documents to return]'
