@@ -19,4 +19,10 @@ Step 3: parse the dataset to json bulks
 
 Step 4: push to the server
 
+- make sure elastic search is active
 - run push_to_server.py
+
+Step 5: open the search engine
+
+- run html/server.py
+- open browser and go to localhost:5000
