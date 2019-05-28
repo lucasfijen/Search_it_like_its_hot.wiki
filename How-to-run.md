@@ -18,7 +18,7 @@ In the the folder of the search engine make three folders:
 
 go to https://archive.org/details/stackexchange
 
-download a few small categories from the 7z map (make sure u get the normal ones and not the meta files)
+download a few small categories from the 7z map (make sure you get the normal ones and not the meta files)
 place the .7z files in the dataset folder.
 
 #### Step 3: parse the dataset to json bulks
